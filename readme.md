@@ -48,4 +48,8 @@ class Transformer extends AbstractTransformer {
 }
 ```
 
-The above little class represents a simple, concrete object based on the functionality of the `AbstractTransformer` found within this repo.  The abstract object's implementation of the `canTransform` and `transform` methods of our interface make sure that we use the `getTransformationMethod` to identify the name of a method that can transform data labeled by `$field` and then will call that method when we need it returning its result.
+## Storage Transformers
+
+Sometimes you want to transform data as it goes into or out of storage (e.g. a database).  For that, you can extend the `AbstractStorageTransformer` or implement the `StorageTransformerInterface`.  Either way, these objects are very similar to "regular" transformers, except they make use of a `$forStorage` flag.  When it's true, we assume data is going into storage; when it's false, it's coming out.
+
+So, if you need to sanitize data before saving it in a database, you could pass it through the `transformForStorage` method.  Or, perhaps you've stored [Usonian](https://en.wiktionary.org/wiki/Usonian) addresses in the database using full state names for display in data tables or whatever.  But, when displaying the addresses in a more USPS-friendly format, the `transformFromStorage` method could be used to transform them into their abbreviations, e.g. Virgina to VA.
