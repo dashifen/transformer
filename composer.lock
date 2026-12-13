@@ -4,24 +4,24 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4e265cf68f8a7658a3f359689c9e5cfd",
+    "content-hash": "487454681d6edaa9a44a7940c70643a2",
     "packages": [
         {
             "name": "dashifen/exception",
-            "version": "1.2.0",
+            "version": "2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dashifen/exception.git",
-                "reference": "e795e1d973e9f781eb3a8371b6299c852eef9bc1"
+                "reference": "f178eb27e09132bbd5d51b0ab980f08d7299ba71"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dashifen/exception/zipball/e795e1d973e9f781eb3a8371b6299c852eef9bc1",
-                "reference": "e795e1d973e9f781eb3a8371b6299c852eef9bc1",
+                "url": "https://api.github.com/repos/dashifen/exception/zipball/f178eb27e09132bbd5d51b0ab980f08d7299ba71",
+                "reference": "f178eb27e09132bbd5d51b0ab980f08d7299ba71",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.3"
+                "php": ">=8.5"
             },
             "type": "library",
             "autoload": {
@@ -42,17 +42,23 @@
                 }
             ],
             "description": "a base class for exceptions in Dashifen's other work",
-            "time": "2019-12-12T14:26:49+00:00"
+            "support": {
+                "issues": "https://github.com/dashifen/exception/issues",
+                "source": "https://github.com/dashifen/exception/tree/2.0.0"
+            },
+            "time": "2026-12-13T00:28:00+00:00",
+            "published-time": "2026-12-13T00:28:28+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=7.3"
+        "php": ">=8.4"
     },
-    "platform-dev": []
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
 }
